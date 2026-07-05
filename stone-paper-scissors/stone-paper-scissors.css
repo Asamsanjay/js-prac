@@ -1,0 +1,100 @@
+.para1,.para2,.para3,.result{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    text-shadow: 0cqb;
+    font-style: italic;
+}
+.result{
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+font-weight: 900;
+text-transform: capitalize;
+}
+body{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    height:800px ;
+    align-items: center;
+}
+.stone-paper-image{
+    width: 100px;
+    height: 100px;
+    border: 4px,white,solid;
+    border-radius: 50px;
+    margin-left: 20px;
+    background-color: transparent;
+    margin-right: 20px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+.button-div{
+    background-color: black;
+}
+.stone-but,.paper-but,.scissors-but{
+    width: 100px;
+    height: 100px;
+    border: none;
+    background-color: transparent;
+    margin-left: 20px;
+}
+.button-div{
+    display: block;
+     background-color: rgba(138, 194, 106, 0.83);
+    color: black;
+}
+.special-buttons{
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 15px;
+    margin-top: 8px;
+}
+.pick-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+.pick-css{
+      display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 10px;
+}
+.header{
+    border: 3px,dotted,rgb(255, 255, 255);
+    width: 500px;
+    box-shadow: 10px;
+    height: 450px;
+    background-color: rgba(138, 194, 106, 0.83);
+    color: black;
+}
+.result-div{
+    display: flex;
+    justify-content:space-around;
+    align-self: center;
+    border: 2px,solid,gray;
+}
+h1{
+      border: 2px,solid,gray;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size:larger;
+    
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.special-div{
+    display: flex;
+    justify-content: center;
+}
